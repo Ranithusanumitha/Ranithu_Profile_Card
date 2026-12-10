@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranithu - Profile Card</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="card">
+        <div class="banner"></div>
+
+        <div class="card-content">
+            <header>
+                <img src="my_bike_s1000rr.jpg" alt="Photo of Ranithu" class="profile-img">
+                <h1>Hello, I'm<br><span class="name-text">Ranithu Sanumitha.</span></h1>
+
+                <div class="date-time-box">
+                    <span><i class="fa-regular fa-calendar"></i> <span id="date"></span></span>
+                    <span class="divider">|</span>
+                    <span><i class="fa-regular fa-clock"></i> <span id="time"></span></span>
+                </div>
+
+                <p id="greeting"></p>
+            </header>
+
+            <section class="facts-section">
+                <ul class="facts-list">
+                    <li>I LOVE CYCLING AND RIDING MOTORCYCLES.</li>
+                    <li>I ENJOY MAKING DIY CRAFTS.</li>
+                    <li>I LOVE GRAPHIC DESIGN.</li>
+                    <li>I ENJOY LEARNING NEW CODING TRICKS.</li>
+                </ul>
+                <p id="fact-text"></p>
+            </section>
+
+            <section class="row">
+                <button id="theme" class="btn" type="button">Theme</button>
+                <button id="like" class="btn" type="button"><span id="like-label">Like</span> · <span id="count">0</span></button>
+            </section>
+
+            <section class="row">
+                <button id="fact-btn" class="btn" type="button">Random Fact</button>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

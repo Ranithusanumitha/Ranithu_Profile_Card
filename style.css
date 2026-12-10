@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #dce6f5, #f4f7fb);
+    color: #0b2545;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.card {
+    background: #ffffff;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 22px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(11, 37, 69, 0.18);
+    transition: 0.3s;
+}
+
+.banner {
+    height: 105px;
+    background: linear-gradient(90deg, #0b2545, #c8102e);
+}
+
+.card-content {
+    padding: 0 25px 28px 25px;
+}
+
+.profile-img {
+    width: 125px;
+    height: 125px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+    margin-top: -65px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.08);
+}
+
+h1 {
+    margin: 0 0 12px 0;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #0b2545;
+}
+
+.name-text {
+    color: #c8102e;
+}
+
+.date-time-box {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #f4f6fa;
+    border: 1px solid #d0d7e2;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #0b2545;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.date-time-box i {
+    color: #6b7280;
+    margin-right: 4px;
+}
+
+.divider {
+    color: #9ca3af;
+}
+
+#greeting {
+    margin: 4px 0 16px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #e63946;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.facts-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    text-align: left;
+}
+
+.facts-list li {
+    background: #f4f6fa;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border-left: 4px solid #c8102e;
+    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    transition: 0.3s;
+}
+
+.facts-list li:hover {
+    transform: translateX(4px);
+}
+
+#fact-text {
+    font-size: 13px;
+    font-style: italic;
+    color: #0b2545;
+    min-height: 20px;
+    margin: 12px 0 18px 0;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+#theme {
+    background: #ffffff;
+    color: #0b2545;
+    border: 2px solid #0b2545;
+}
+
+#theme:hover {
+    background: #0b2545;
+    color: #ffffff;
+}
+
+#like {
+    background: #c8102e;
+    color: #ffffff;
+    border: 2px solid #c8102e;
+}
+
+#like:hover {
+    background: #9e0b23;
+    border-color: #9e0b23;
+}
+
+#fact-btn {
+    background: linear-gradient(90deg, #0b2545, #1b3b6f);
+    color: #ffffff;
+    border: none;
+    width: 100%;
+    padding: 12px;
+}
+
+#fact-btn:hover {
+    background: linear-gradient(90deg, #c8102e, #e63946);
+}
+
+.dark {
+    background: linear-gradient(135deg, #070d17, #101f36);
+    color: #f3f1fa;
+}
+
+.dark .card {
+    background: #132238;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.dark .profile-img {
+    border-color: #132238;
+}
+
+.dark .tagline {
+    color: #60a5fa;
+}
+
+.dark .line {
+    background: #60a5fa;
+}
+
+.dark h1 {
+    color: #ffffff;
+}
+
+.dark .name-text {
+    color: #60a5fa;
+}
+
+.dark .date-time-box {
+    background: #0d1626;
+    border-color: #2b3a55;
+    color: #e2e8f0;
+}
+
+.dark .date-time-box i {
+    color: #94a3b8;
+}
+
+.dark .divider {
+    color: #475569;
+}
+
+.dark #greeting {
+    color: #ff4757;
+}
+
+.dark .facts-list li {
+    background: #1b2f4d;
+    color: #e6edf7;
+}
+
+.dark #fact-text {
+    color: #ffd166;
+}
+
+.dark #theme {
+    background: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.dark #theme:hover {
+    background: #ffffff;
+    color: #0b2545;
+}
+
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
